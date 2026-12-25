@@ -1,0 +1,17 @@
+{
+  "evaluation_type": "Offline Duplicate Candidate Retrieval",
+  "ground_truth_proxy": "Synthetic incident_id groups (never used at runtime)",
+  "limitation_note": "Evaluated on synthetic linguistic variations of the same incident; real-world citizen duplicates may exhibit greater vocabulary variance.",
+  "config": {
+    "max_distance_meters": 1000.0,
+    "min_score_threshold": 0.28,
+    "top_k": 5
+  },
+  "total_queries": 345,
+  "precision": 0.9899,
+  "recall": 0.9993,
+  "f1": 0.9946,
+  "precision_at_k": 0.9919,
+  "recall_at_k": 0.9993,
+  "candidate_retrieval_coverage": 1.0
+}

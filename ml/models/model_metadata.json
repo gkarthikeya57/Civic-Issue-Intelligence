@@ -1,0 +1,31 @@
+{
+  "model_version": "1.0.0",
+  "selected_parent_model": "tfidf_word_char_linear_svm",
+  "subcategory_model": "tfidf_word_char_logreg",
+  "trained_at_utc": "2026-12-25T05:57:02.883302+00:00",
+  "dataset_is_synthetic": true,
+  "dataset_samples_total": 345,
+  "train_samples": 260,
+  "test_samples": 85,
+  "train_incident_groups": 52,
+  "test_incident_groups": 17,
+  "split_method": "GroupShuffleSplit(test_size=0.25, group=incident_id)",
+  "cv_method": "GroupKFold(n_splits=5, group=incident_id)",
+  "leakage_check_passed": true,
+  "confidence_policy": {
+    "high_confidence_threshold": 0.65,
+    "review_threshold": 0.4,
+    "fallback_below": 0.4,
+    "note": "Temperature-scaled or softmax probability scores used for ranking/abstention; not claimed as universally calibrated on out-of-distribution real-world text."
+  },
+  "selected_model_test_metrics": {
+    "accuracy": 0.8824,
+    "macro_f1": 0.8758,
+    "weighted_f1": 0.8813,
+    "cv_5fold_macro_f1_mean": 0.8507
+  },
+  "subcategory_test_metrics": {
+    "accuracy": 0.7647,
+    "macro_f1": 0.3367
+  }
+}

@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:civictest;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+app:
+  jwt:
+    secret: test-secret-key-for-civic-issue-intelligence-unit-tests-2026
+    expiration-ms: 3600000
+  ml:
+    service-url: http://localhost:19999

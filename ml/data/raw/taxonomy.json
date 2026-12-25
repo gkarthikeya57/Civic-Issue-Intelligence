@@ -1,0 +1,87 @@
+{
+  "taxonomy_version": "1.0.0",
+  "domain": "Hyderabad Urban Civic Infrastructure",
+  "fallback_category": "OTHER_CIVIC_ISSUE",
+  "categories": [
+    {
+      "code": "ROADS_AND_FOOTPATHS",
+      "name": "Roads & Footpaths",
+      "description": "Carriageway defects, potholes, pedestrian footpaths, and road safety hazards.",
+      "subcategories": [
+        { "code": "POTHOLE", "name": "Pothole", "default_priority": "HIGH" },
+        { "code": "DAMAGED_ROAD", "name": "Damaged Road", "default_priority": "HIGH" },
+        { "code": "DAMAGED_FOOTPATH", "name": "Damaged Footpath", "default_priority": "MEDIUM" },
+        { "code": "WATERLOGGED_ROAD", "name": "Waterlogged Road", "default_priority": "HIGH" },
+        { "code": "UNMARKED_SPEED_BREAKER", "name": "Unmarked Speed Breaker", "default_priority": "MEDIUM" }
+      ]
+    },
+    {
+      "code": "SANITATION_AND_WASTE",
+      "name": "Sanitation & Waste",
+      "description": "Solid waste collection, overflowing bins, illegal dumping, and sanitation hazards.",
+      "subcategories": [
+        { "code": "MISSED_GARBAGE_COLLECTION", "name": "Missed Garbage Collection", "default_priority": "MEDIUM" },
+        { "code": "OVERFLOWING_GARBAGE_BIN", "name": "Overflowing Garbage Bin", "default_priority": "HIGH" },
+        { "code": "ILLEGAL_DUMPING", "name": "Illegal Dumping", "default_priority": "MEDIUM" },
+        { "code": "DEAD_ANIMAL_REMOVAL", "name": "Dead Animal Removal", "default_priority": "HIGH" },
+        { "code": "OPEN_BURNING_OF_WASTE", "name": "Open Burning of Waste", "default_priority": "HIGH" }
+      ]
+    },
+    {
+      "code": "WATER_SUPPLY",
+      "name": "Water Supply",
+      "description": "Potable water supply disruptions, pipeline leaks, pressure, and contamination.",
+      "subcategories": [
+        { "code": "WATER_SUPPLY_INTERRUPTION", "name": "Water Supply Interruption", "default_priority": "HIGH" },
+        { "code": "WATER_LEAKAGE", "name": "Water Leakage", "default_priority": "HIGH" },
+        { "code": "CONTAMINATED_WATER", "name": "Contaminated Water", "default_priority": "CRITICAL" },
+        { "code": "LOW_WATER_PRESSURE", "name": "Low Water Pressure", "default_priority": "MEDIUM" },
+        { "code": "DAMAGED_WATER_PIPELINE", "name": "Damaged Water Pipeline", "default_priority": "HIGH" }
+      ]
+    },
+    {
+      "code": "DRAINAGE_AND_SEWERAGE",
+      "name": "Drainage & Sewerage",
+      "description": "Stormwater drains, sewer overflows, open manholes, and choked culverts.",
+      "subcategories": [
+        { "code": "BLOCKED_DRAIN", "name": "Blocked Drain", "default_priority": "HIGH" },
+        { "code": "DRAINAGE_OVERFLOW", "name": "Drainage Overflow", "default_priority": "CRITICAL" },
+        { "code": "OPEN_MANHOLE", "name": "Open Manhole", "default_priority": "CRITICAL" },
+        { "code": "SEWER_LINE_LEAKAGE", "name": "Sewer Line Leakage", "default_priority": "HIGH" },
+        { "code": "STORMWATER_DRAIN_DAMAGE", "name": "Stormwater Drain Damage", "default_priority": "MEDIUM" }
+      ]
+    },
+    {
+      "code": "STREETLIGHTS_AND_ELECTRICAL",
+      "name": "Streetlights & Electrical",
+      "description": "Public street lighting, exposed cables, damaged poles, and electrical hazards.",
+      "subcategories": [
+        { "code": "NON_FUNCTIONAL_STREETLIGHT", "name": "Non-Functional Streetlight", "default_priority": "MEDIUM" },
+        { "code": "FLICKERING_STREETLIGHT", "name": "Flickering Streetlight", "default_priority": "LOW" },
+        { "code": "EXPOSED_ELECTRICAL_WIRES", "name": "Exposed Electrical Wires", "default_priority": "CRITICAL" },
+        { "code": "DAMAGED_ELECTRIC_POLE", "name": "Damaged Electric Pole", "default_priority": "CRITICAL" },
+        { "code": "DAYTIME_BURNING_STREETLIGHT", "name": "Daytime Burning Streetlight", "default_priority": "LOW" }
+      ]
+    },
+    {
+      "code": "PUBLIC_SPACES_AND_PARKS",
+      "name": "Public Spaces & Parks",
+      "description": "Parks, public benches, encroachments, overgrown vegetation, and vector control.",
+      "subcategories": [
+        { "code": "DAMAGED_PUBLIC_BENCH_OR_FIXTURE", "name": "Damaged Public Bench or Fixture", "default_priority": "LOW" },
+        { "code": "OVERGROWN_VEGETATION", "name": "Overgrown Vegetation", "default_priority": "LOW" },
+        { "code": "PARK_MAINTENANCE_ISSUE", "name": "Park Maintenance Issue", "default_priority": "LOW" },
+        { "code": "ENCROACHMENT_ON_PUBLIC_SPACE", "name": "Encroachment on Public Space", "default_priority": "MEDIUM" },
+        { "code": "MOSQUITO_BREEDING_IN_PUBLIC_AREA", "name": "Mosquito Breeding in Public Area", "default_priority": "HIGH" }
+      ]
+    }
+  ],
+  "fallback": {
+    "code": "OTHER_CIVIC_ISSUE",
+    "name": "Other Civic Issue",
+    "subcategories": [
+      { "code": "GENERAL_CIVIC_INFRASTRUCTURE", "name": "General Civic Infrastructure", "default_priority": "LOW" },
+      { "code": "OUT_OF_SCOPE_OR_UNCLEAR", "name": "Out of Scope or Unclear", "default_priority": "LOW" }
+    ]
+  }
+}

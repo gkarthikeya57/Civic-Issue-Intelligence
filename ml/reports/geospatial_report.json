@@ -1,0 +1,343 @@
+{
+  "sufficient_data": true,
+  "minimum_required_records": 3,
+  "total_records": 69,
+  "coordinate_records": 69,
+  "eps_meters": 2500.0,
+  "cluster_count": 9,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "centroid_lat": 17.420211,
+      "centroid_lng": 78.440468,
+      "complaint_count": 19,
+      "dominant_category": "ROADS_AND_FOOTPATHS",
+      "category_breakdown": {
+        "ROADS_AND_FOOTPATHS": 4,
+        "SANITATION_AND_WASTE": 4,
+        "PUBLIC_SPACES_AND_PARKS": 4,
+        "STREETLIGHTS_AND_ELECTRICAL": 3,
+        "WATER_SUPPLY": 2,
+        "DRAINAGE_AND_SEWERAGE": 2
+      },
+      "dominant_locality": "Tolichowki",
+      "radius_meters": 2500.0,
+      "severity_level": "HIGH"
+    },
+    {
+      "cluster_id": 1,
+      "centroid_lat": 17.438897,
+      "centroid_lng": 78.39957,
+      "complaint_count": 12,
+      "dominant_category": "ROADS_AND_FOOTPATHS",
+      "category_breakdown": {
+        "ROADS_AND_FOOTPATHS": 3,
+        "WATER_SUPPLY": 2,
+        "DRAINAGE_AND_SEWERAGE": 2,
+        "PUBLIC_SPACES_AND_PARKS": 2,
+        "SANITATION_AND_WASTE": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1,
+        "OTHER_CIVIC_ISSUE": 1
+      },
+      "dominant_locality": "Jubilee Hills",
+      "radius_meters": 2500.0,
+      "severity_level": "HIGH"
+    },
+    {
+      "cluster_id": 5,
+      "centroid_lat": 17.34469,
+      "centroid_lng": 78.552882,
+      "complaint_count": 8,
+      "dominant_category": "WATER_SUPPLY",
+      "category_breakdown": {
+        "WATER_SUPPLY": 2,
+        "DRAINAGE_AND_SEWERAGE": 2,
+        "ROADS_AND_FOOTPATHS": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1,
+        "OTHER_CIVIC_ISSUE": 1
+      },
+      "dominant_locality": "LB Nagar",
+      "radius_meters": 2500.0,
+      "severity_level": "MODERATE"
+    },
+    {
+      "cluster_id": 4,
+      "centroid_lat": 17.43907,
+      "centroid_lng": 78.49812,
+      "complaint_count": 7,
+      "dominant_category": "ROADS_AND_FOOTPATHS",
+      "category_breakdown": {
+        "ROADS_AND_FOOTPATHS": 2,
+        "DRAINAGE_AND_SEWERAGE": 2,
+        "SANITATION_AND_WASTE": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1,
+        "OTHER_CIVIC_ISSUE": 1
+      },
+      "dominant_locality": "Secunderabad",
+      "radius_meters": 2500.0,
+      "severity_level": "MODERATE"
+    },
+    {
+      "cluster_id": 2,
+      "centroid_lat": 17.367995,
+      "centroid_lng": 78.523458,
+      "complaint_count": 6,
+      "dominant_category": "SANITATION_AND_WASTE",
+      "category_breakdown": {
+        "SANITATION_AND_WASTE": 2,
+        "ROADS_AND_FOOTPATHS": 1,
+        "WATER_SUPPLY": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1
+      },
+      "dominant_locality": "Dilsukhnagar",
+      "radius_meters": 2500.0,
+      "severity_level": "MODERATE"
+    },
+    {
+      "cluster_id": 3,
+      "centroid_lat": 17.405765,
+      "centroid_lng": 78.557144,
+      "complaint_count": 5,
+      "dominant_category": "STREETLIGHTS_AND_ELECTRICAL",
+      "category_breakdown": {
+        "STREETLIGHTS_AND_ELECTRICAL": 2,
+        "ROADS_AND_FOOTPATHS": 1,
+        "DRAINAGE_AND_SEWERAGE": 1,
+        "OTHER_CIVIC_ISSUE": 1
+      },
+      "dominant_locality": "Uppal",
+      "radius_meters": 2500.0,
+      "severity_level": "MODERATE"
+    },
+    {
+      "cluster_id": 6,
+      "centroid_lat": 17.497644,
+      "centroid_lng": 78.362425,
+      "complaint_count": 4,
+      "dominant_category": "SANITATION_AND_WASTE",
+      "category_breakdown": {
+        "SANITATION_AND_WASTE": 1,
+        "DRAINAGE_AND_SEWERAGE": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1
+      },
+      "dominant_locality": "Miyapur",
+      "radius_meters": 2500.0,
+      "severity_level": "MODERATE"
+    },
+    {
+      "cluster_id": 7,
+      "centroid_lat": 17.46524,
+      "centroid_lng": 78.357691,
+      "complaint_count": 3,
+      "dominant_category": "SANITATION_AND_WASTE",
+      "category_breakdown": {
+        "SANITATION_AND_WASTE": 1,
+        "WATER_SUPPLY": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1
+      },
+      "dominant_locality": "Kondapur",
+      "radius_meters": 2500.0,
+      "severity_level": "MODERATE"
+    },
+    {
+      "cluster_id": 8,
+      "centroid_lat": 17.400981,
+      "centroid_lng": 78.486292,
+      "complaint_count": 3,
+      "dominant_category": "WATER_SUPPLY",
+      "category_breakdown": {
+        "WATER_SUPPLY": 2,
+        "DRAINAGE_AND_SEWERAGE": 1
+      },
+      "dominant_locality": "Himayatnagar",
+      "radius_meters": 2500.0,
+      "severity_level": "MODERATE"
+    }
+  ],
+  "locality_summaries": [
+    {
+      "locality": "LB Nagar",
+      "total_complaints": 8,
+      "dominant_category": "WATER_SUPPLY",
+      "category_breakdown": {
+        "WATER_SUPPLY": 2,
+        "DRAINAGE_AND_SEWERAGE": 2,
+        "ROADS_AND_FOOTPATHS": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1,
+        "OTHER_CIVIC_ISSUE": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Jubilee Hills",
+      "total_complaints": 7,
+      "dominant_category": "ROADS_AND_FOOTPATHS",
+      "category_breakdown": {
+        "ROADS_AND_FOOTPATHS": 2,
+        "SANITATION_AND_WASTE": 1,
+        "WATER_SUPPLY": 1,
+        "DRAINAGE_AND_SEWERAGE": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1,
+        "OTHER_CIVIC_ISSUE": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Secunderabad",
+      "total_complaints": 7,
+      "dominant_category": "ROADS_AND_FOOTPATHS",
+      "category_breakdown": {
+        "ROADS_AND_FOOTPATHS": 2,
+        "DRAINAGE_AND_SEWERAGE": 2,
+        "SANITATION_AND_WASTE": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1,
+        "OTHER_CIVIC_ISSUE": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Dilsukhnagar",
+      "total_complaints": 6,
+      "dominant_category": "SANITATION_AND_WASTE",
+      "category_breakdown": {
+        "SANITATION_AND_WASTE": 2,
+        "ROADS_AND_FOOTPATHS": 1,
+        "WATER_SUPPLY": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Tolichowki",
+      "total_complaints": 6,
+      "dominant_category": "SANITATION_AND_WASTE",
+      "category_breakdown": {
+        "SANITATION_AND_WASTE": 2,
+        "ROADS_AND_FOOTPATHS": 1,
+        "WATER_SUPPLY": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Begumpet",
+      "total_complaints": 5,
+      "dominant_category": "STREETLIGHTS_AND_ELECTRICAL",
+      "category_breakdown": {
+        "STREETLIGHTS_AND_ELECTRICAL": 2,
+        "ROADS_AND_FOOTPATHS": 1,
+        "SANITATION_AND_WASTE": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Madhapur",
+      "total_complaints": 5,
+      "dominant_category": "ROADS_AND_FOOTPATHS",
+      "category_breakdown": {
+        "ROADS_AND_FOOTPATHS": 1,
+        "WATER_SUPPLY": 1,
+        "DRAINAGE_AND_SEWERAGE": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Uppal",
+      "total_complaints": 5,
+      "dominant_category": "STREETLIGHTS_AND_ELECTRICAL",
+      "category_breakdown": {
+        "STREETLIGHTS_AND_ELECTRICAL": 2,
+        "ROADS_AND_FOOTPATHS": 1,
+        "DRAINAGE_AND_SEWERAGE": 1,
+        "OTHER_CIVIC_ISSUE": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Banjara Hills",
+      "total_complaints": 4,
+      "dominant_category": "ROADS_AND_FOOTPATHS",
+      "category_breakdown": {
+        "ROADS_AND_FOOTPATHS": 1,
+        "SANITATION_AND_WASTE": 1,
+        "DRAINAGE_AND_SEWERAGE": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Miyapur",
+      "total_complaints": 4,
+      "dominant_category": "SANITATION_AND_WASTE",
+      "category_breakdown": {
+        "SANITATION_AND_WASTE": 1,
+        "DRAINAGE_AND_SEWERAGE": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Himayatnagar",
+      "total_complaints": 3,
+      "dominant_category": "WATER_SUPPLY",
+      "category_breakdown": {
+        "WATER_SUPPLY": 2,
+        "DRAINAGE_AND_SEWERAGE": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Kondapur",
+      "total_complaints": 3,
+      "dominant_category": "SANITATION_AND_WASTE",
+      "category_breakdown": {
+        "SANITATION_AND_WASTE": 1,
+        "WATER_SUPPLY": 1,
+        "STREETLIGHTS_AND_ELECTRICAL": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Somajiguda",
+      "total_complaints": 3,
+      "dominant_category": "ROADS_AND_FOOTPATHS",
+      "category_breakdown": {
+        "ROADS_AND_FOOTPATHS": 1,
+        "WATER_SUPPLY": 1,
+        "PUBLIC_SPACES_AND_PARKS": 1
+      },
+      "recurring_flag": true
+    },
+    {
+      "locality": "Gachibowli",
+      "total_complaints": 2,
+      "dominant_category": "ROADS_AND_FOOTPATHS",
+      "category_breakdown": {
+        "ROADS_AND_FOOTPATHS": 1,
+        "DRAINAGE_AND_SEWERAGE": 1
+      },
+      "recurring_flag": false
+    },
+    {
+      "locality": "Ameerpet",
+      "total_complaints": 1,
+      "dominant_category": "DRAINAGE_AND_SEWERAGE",
+      "category_breakdown": {
+        "DRAINAGE_AND_SEWERAGE": 1
+      },
+      "recurring_flag": false
+    }
+  ],
+  "is_synthetic": true,
+  "data_notice": "Geospatial clusters are computed on synthetic Hyderabad public-space coordinates."
+}

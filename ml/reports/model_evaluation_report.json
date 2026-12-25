@@ -1,0 +1,672 @@
+{
+  "model_version": "1.0.0",
+  "generated_at_utc": "2026-12-25T05:57:02.883302+00:00",
+  "dataset_disclosure": "Evaluated on explicitly labelled SYNTHETIC Hyderabad civic dataset using incident-aware GroupShuffleSplit.",
+  "split_summary": {
+    "total_samples": 345,
+    "train_samples": 260,
+    "test_samples": 85,
+    "train_groups": 52,
+    "test_groups": 17,
+    "group_overlap": 0
+  },
+  "labels": [
+    "DRAINAGE_AND_SEWERAGE",
+    "OTHER_CIVIC_ISSUE",
+    "PUBLIC_SPACES_AND_PARKS",
+    "ROADS_AND_FOOTPATHS",
+    "SANITATION_AND_WASTE",
+    "STREETLIGHTS_AND_ELECTRICAL",
+    "WATER_SUPPLY"
+  ],
+  "selected_model": "tfidf_word_char_linear_svm",
+  "selection_rationale": "Selected tfidf_word_char_linear_svm based on highest held-out group-aware test Macro-F1 (0.8758) and 5-fold GroupKFold CV Macro-F1 (0.8507).",
+  "model_comparison": [
+    {
+      "model_name": "tfidf_word_logreg",
+      "accuracy": 0.8471,
+      "macro_precision": 0.8851,
+      "macro_recall": 0.8714,
+      "macro_f1": 0.8483,
+      "weighted_precision": 0.8962,
+      "weighted_recall": 0.8471,
+      "weighted_f1": 0.8409,
+      "cv_5fold_macro_f1_mean": 0.8253,
+      "cv_5fold_macro_f1_std": 0.096,
+      "cv_5fold_accuracy_mean": 0.8876,
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          12,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ]
+      ],
+      "per_class_metrics": {
+        "DRAINAGE_AND_SEWERAGE": {
+          "precision": 0.8696,
+          "recall": 1.0,
+          "f1": 0.9302,
+          "support": 20
+        },
+        "OTHER_CIVIC_ISSUE": {
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "support": 5
+        },
+        "PUBLIC_SPACES_AND_PARKS": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "support": 20
+        },
+        "ROADS_AND_FOOTPATHS": {
+          "precision": 0.5556,
+          "recall": 1.0,
+          "f1": 0.7143,
+          "support": 10
+        },
+        "SANITATION_AND_WASTE": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 10
+        },
+        "STREETLIGHTS_AND_ELECTRICAL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 5
+        },
+        "WATER_SUPPLY": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.9677,
+          "support": 15
+        }
+      },
+      "misclassified_count": 13,
+      "misclassified_examples": [
+        {
+          "test_index": 11,
+          "text_snippet": "Unknown tippers are dumping rubble and garbage beside Jubilee Hills road at night.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.3714
+        },
+        {
+          "test_index": 12,
+          "text_snippet": "Open dumping of commercial waste near Jubilee Hills park boundary wall.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "DRAINAGE_AND_SEWERAGE",
+          "confidence": 0.201
+        },
+        {
+          "test_index": 13,
+          "text_snippet": "Large pile of illegally dumped trash blocking the side lane in Jubilee Hills.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "WATER_SUPPLY",
+          "confidence": 0.2046
+        },
+        {
+          "test_index": 14,
+          "text_snippet": "Unauthorized garbage dump site developing near Jubilee Hills culvert.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "DRAINAGE_AND_SEWERAGE",
+          "confidence": 0.2199
+        },
+        {
+          "test_index": 16,
+          "text_snippet": "Unknown tippers are dumping rubble and garbage beside Dilsukhnagar road at night.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.3091
+        },
+        {
+          "test_index": 65,
+          "text_snippet": "Illegal temporary stalls have encroached the entire footpath in Secunderabad.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.2314
+        },
+        {
+          "test_index": 66,
+          "text_snippet": "Commercial shops placed generators and goods on public road in Secunderabad.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.2409
+        },
+        {
+          "test_index": 68,
+          "text_snippet": "Parked abandoned vehicles occupying public street space in Secunderabad.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "OTHER_CIVIC_ISSUE",
+          "confidence": 0.2655
+        },
+        {
+          "test_index": 69,
+          "text_snippet": "Encroachment on public walkway near Secunderabad metro exit blocking commuters.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.2718
+        },
+        {
+          "test_index": 70,
+          "text_snippet": "Illegal temporary stalls have encroached the entire footpath in Banjara Hills.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.2384
+        },
+        {
+          "test_index": 71,
+          "text_snippet": "Commercial shops placed generators and goods on public road in Banjara Hills.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.2619
+        },
+        {
+          "test_index": 73,
+          "text_snippet": "Parked abandoned vehicles occupying public street space in Banjara Hills.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "DRAINAGE_AND_SEWERAGE",
+          "confidence": 0.1869
+        },
+        {
+          "test_index": 74,
+          "text_snippet": "Encroachment on public walkway near Banjara Hills metro exit blocking commuters.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.2895
+        }
+      ]
+    },
+    {
+      "model_name": "tfidf_word_char_linear_svm",
+      "accuracy": 0.8824,
+      "macro_precision": 0.8878,
+      "macro_recall": 0.9,
+      "macro_f1": 0.8758,
+      "weighted_precision": 0.9097,
+      "weighted_recall": 0.8824,
+      "weighted_f1": 0.8813,
+      "cv_5fold_macro_f1_mean": 0.8507,
+      "cv_5fold_macro_f1_std": 0.0831,
+      "cv_5fold_accuracy_mean": 0.9156,
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          14,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ]
+      ],
+      "per_class_metrics": {
+        "DRAINAGE_AND_SEWERAGE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "OTHER_CIVIC_ISSUE": {
+          "precision": 0.7143,
+          "recall": 1.0,
+          "f1": 0.8333,
+          "support": 5
+        },
+        "PUBLIC_SPACES_AND_PARKS": {
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7778,
+          "support": 20
+        },
+        "ROADS_AND_FOOTPATHS": {
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1": 0.7692,
+          "support": 10
+        },
+        "SANITATION_AND_WASTE": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "support": 10
+        },
+        "STREETLIGHTS_AND_ELECTRICAL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 5
+        },
+        "WATER_SUPPLY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        }
+      },
+      "misclassified_count": 10,
+      "misclassified_examples": [
+        {
+          "test_index": 11,
+          "text_snippet": "Unknown tippers are dumping rubble and garbage beside Jubilee Hills road at night.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.9888
+        },
+        {
+          "test_index": 12,
+          "text_snippet": "Open dumping of commercial waste near Jubilee Hills park boundary wall.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "PUBLIC_SPACES_AND_PARKS",
+          "confidence": 0.8421
+        },
+        {
+          "test_index": 16,
+          "text_snippet": "Unknown tippers are dumping rubble and garbage beside Dilsukhnagar road at night.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.8141
+        },
+        {
+          "test_index": 17,
+          "text_snippet": "Open dumping of commercial waste near Dilsukhnagar park boundary wall.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "PUBLIC_SPACES_AND_PARKS",
+          "confidence": 0.8791
+        },
+        {
+          "test_index": 65,
+          "text_snippet": "Illegal temporary stalls have encroached the entire footpath in Secunderabad.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.9021
+        },
+        {
+          "test_index": 66,
+          "text_snippet": "Commercial shops placed generators and goods on public road in Secunderabad.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "OTHER_CIVIC_ISSUE",
+          "confidence": 0.9596
+        },
+        {
+          "test_index": 68,
+          "text_snippet": "Parked abandoned vehicles occupying public street space in Secunderabad.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "OTHER_CIVIC_ISSUE",
+          "confidence": 0.8627
+        },
+        {
+          "test_index": 69,
+          "text_snippet": "Encroachment on public walkway near Secunderabad metro exit blocking commuters.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.8355
+        },
+        {
+          "test_index": 70,
+          "text_snippet": "Illegal temporary stalls have encroached the entire footpath in Banjara Hills.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.8353
+        },
+        {
+          "test_index": 74,
+          "text_snippet": "Encroachment on public walkway near Banjara Hills metro exit blocking commuters.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.6122
+        }
+      ]
+    },
+    {
+      "model_name": "tfidf_word_multinomial_nb",
+      "accuracy": 0.8,
+      "macro_precision": 0.8539,
+      "macro_recall": 0.8143,
+      "macro_f1": 0.7938,
+      "weighted_precision": 0.8788,
+      "weighted_recall": 0.8,
+      "weighted_f1": 0.7972,
+      "cv_5fold_macro_f1_mean": 0.7048,
+      "cv_5fold_macro_f1_std": 0.0813,
+      "cv_5fold_accuracy_mean": 0.8025,
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          10,
+          8,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          5,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ]
+      ],
+      "per_class_metrics": {
+        "DRAINAGE_AND_SEWERAGE": {
+          "precision": 0.9091,
+          "recall": 1.0,
+          "f1": 0.9524,
+          "support": 20
+        },
+        "OTHER_CIVIC_ISSUE": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889,
+          "support": 5
+        },
+        "PUBLIC_SPACES_AND_PARKS": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 20
+        },
+        "ROADS_AND_FOOTPATHS": {
+          "precision": 0.4348,
+          "recall": 1.0,
+          "f1": 0.6061,
+          "support": 10
+        },
+        "SANITATION_AND_WASTE": {
+          "precision": 0.8,
+          "recall": 0.4,
+          "f1": 0.5333,
+          "support": 10
+        },
+        "STREETLIGHTS_AND_ELECTRICAL": {
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "support": 5
+        },
+        "WATER_SUPPLY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        }
+      },
+      "misclassified_count": 17,
+      "misclassified_examples": [
+        {
+          "test_index": 10,
+          "text_snippet": "Construction debris and plastic waste illegally dumped on vacant plot in Jubilee Hills.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.2773
+        },
+        {
+          "test_index": 11,
+          "text_snippet": "Unknown tippers are dumping rubble and garbage beside Jubilee Hills road at night.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.6414
+        },
+        {
+          "test_index": 12,
+          "text_snippet": "Open dumping of commercial waste near Jubilee Hills park boundary wall.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "DRAINAGE_AND_SEWERAGE",
+          "confidence": 0.2462
+        },
+        {
+          "test_index": 13,
+          "text_snippet": "Large pile of illegally dumped trash blocking the side lane in Jubilee Hills.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.2748
+        },
+        {
+          "test_index": 14,
+          "text_snippet": "Unauthorized garbage dump site developing near Jubilee Hills culvert.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.3156
+        },
+        {
+          "test_index": 16,
+          "text_snippet": "Unknown tippers are dumping rubble and garbage beside Dilsukhnagar road at night.",
+          "true_label": "SANITATION_AND_WASTE",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.4767
+        },
+        {
+          "test_index": 65,
+          "text_snippet": "Illegal temporary stalls have encroached the entire footpath in Secunderabad.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.401
+        },
+        {
+          "test_index": 66,
+          "text_snippet": "Commercial shops placed generators and goods on public road in Secunderabad.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.414
+        },
+        {
+          "test_index": 67,
+          "text_snippet": "Unauthorized fencing encroaching onto Secunderabad municipal park land.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "DRAINAGE_AND_SEWERAGE",
+          "confidence": 0.2075
+        },
+        {
+          "test_index": 68,
+          "text_snippet": "Parked abandoned vehicles occupying public street space in Secunderabad.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.3124
+        },
+        {
+          "test_index": 69,
+          "text_snippet": "Encroachment on public walkway near Secunderabad metro exit blocking commuters.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.4839
+        },
+        {
+          "test_index": 70,
+          "text_snippet": "Illegal temporary stalls have encroached the entire footpath in Banjara Hills.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.4087
+        },
+        {
+          "test_index": 71,
+          "text_snippet": "Commercial shops placed generators and goods on public road in Banjara Hills.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.4182
+        },
+        {
+          "test_index": 72,
+          "text_snippet": "Unauthorized fencing encroaching onto Banjara Hills municipal park land.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "SANITATION_AND_WASTE",
+          "confidence": 0.2452
+        },
+        {
+          "test_index": 73,
+          "text_snippet": "Parked abandoned vehicles occupying public street space in Banjara Hills.",
+          "true_label": "PUBLIC_SPACES_AND_PARKS",
+          "predicted_label": "ROADS_AND_FOOTPATHS",
+          "confidence": 0.3354
+        }
+      ]
+    }
+  ],
+  "subcategory_evaluation": {
+    "model": "tfidf_word_char_logreg",
+    "test_accuracy": 0.7647,
+    "test_macro_f1": 0.3367
+  }
+}
