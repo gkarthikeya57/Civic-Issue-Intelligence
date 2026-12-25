@@ -1,6 +1,8 @@
 # Civic Issue Intelligence
 
-**An ML-Powered full-stack civic complaint reporting, NLP classification, duplicate detection, and geospatial hotspot intelligence platform for Hyderabad, India.**
+**An ML-first civic intelligence platform for Hyderabad, India, focused on complaint classification, duplicate-candidate detection, and geospatial recurrence analysis.**
+
+The core contribution is the Python-based ML pipeline and its evaluation. React and Spring Boot provide the citizen and administrator workflows used to demonstrate those capabilities.
 
 [![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.5-brightgreen?logo=springboot)](https://spring.io/projects/spring-boot)
@@ -123,7 +125,7 @@ stateDiagram-v2
 | **Backend** | Java, Spring Boot, JJWT, SpringDoc OpenAPI | `17`, `3.3.5`, `0.12.6`, `2.6.0` |
 | **Database** | PostgreSQL + PostGIS (Docker), Flyway, H2 (`dev-h2`) | `16` + `3.4`, Spring-managed |
 | **ML Service** | Python, FastAPI, Uvicorn, Pydantic | `3.11+`, `>=0.115.0`, `>=0.30.0`, `>=2.7.0` |
-| **ML & Data** | pandas, NumPy, SciPy, scikit-learn, Joblib, pytest | `>=2.2.0`, `>=1.26.0`, `>=1.13.0`, `>=1.5.0`, `>=1.4.0`, `>=8.0.0` |
+| **ML & Data** | pandas, NumPy, SciPy, Joblib, pytest; portable in-repo TF-IDF and classifier implementations | `>=2.2.0`, `>=1.26.0`, `>=1.13.0`, `>=1.4.0`, `>=8.0.0` |
 
 ---
 
@@ -174,9 +176,18 @@ stateDiagram-v2
 - **PostgreSQL 16** (optional if using the zero-config `dev-h2` profile)
 
 ### 1. Clone & Configure Environment
+
+**Windows PowerShell:**
+```powershell
+git clone https://github.com/gkarthikeya57/Civic-Issue-Intelligence.git
+cd Civic-Issue-Intelligence
+Copy-Item .env.example .env
+```
+
+**macOS / Linux:**
 ```bash
-git clone <your-repo-url>
-cd civic-issue-intelligence-final
+git clone https://github.com/gkarthikeya57/Civic-Issue-Intelligence.git
+cd Civic-Issue-Intelligence
 cp .env.example .env
 ```
 
@@ -279,7 +290,7 @@ Open **`http://localhost:5173`** in your browser.
 ## 11. Project Structure, Limitations & Author
 
 ```text
-civic-issue-intelligence-final/
+Civic-Issue-Intelligence/  # Repository root
 ├── backend/              # Java 17 Spring Boot API, Security, JPA, Flyway
 ├── database/migrations/  # PostgreSQL/PostGIS SQL migrations (V1, V2)
 ├── docs/images/          # Verified application screenshots
@@ -295,4 +306,7 @@ civic-issue-intelligence-final/
 - **Subcategory Granularity**: 32 subcategories with 5–10 training samples each yield `0.3367` Macro-F1; expanding per-subcategory samples will improve fine-grained recall.
 - **PostgreSQL & Docker Verification**: Run `docker compose up --build` in a Docker-enabled environment to validate PostGIS + Flyway end-to-end.
 
+### Author
 
+- GitHub: [@gkarthikeya57](https://github.com/gkarthikeya57)
+- Project type: Independent academic and portfolio project.
