@@ -2,9 +2,9 @@
 
 | Component / Feature | Status | Verification Notes |
 |---|---|---|
-| Synthetic Dataset & Taxonomy (`ml/data/`) | **IMPLEMENTED AND TESTED** | 345 samples, 69 incident groups, 7 parent categories, 32 subcategories; `pytest` verified. |
-| ML Classification Training & Evaluation | **IMPLEMENTED AND TESTED** | 3-model comparison with `GroupShuffleSplit` + `GroupKFold`; `.joblib` artifacts & JSON reports persisted. |
-| Hybrid Duplicate Detection | **IMPLEMENTED AND TESTED** | Haversine + word/char TF-IDF cosine similarity; offline eval + `pytest` + live backend integration. |
+| Synthetic Dataset & Taxonomy (`ml/data/`) | **IMPLEMENTED AND TESTED** | 345 synthetic samples, 69 incident groups, 6 core categories + `OTHER_CIVIC_ISSUE` fallback, 32 subcategories (30 defined + 2 fallback); `pytest` verified. |
+| ML Classification Training & Evaluation | **IMPLEMENTED AND TESTED** | 3-model comparison with incident-aware `GroupShuffleSplit` + `GroupKFold`; selected Linear SVM held-out Macro-F1 0.8758; `.joblib` artifacts & JSON reports persisted. |
+| Hybrid Duplicate Detection | **IMPLEMENTED AND TESTED** | Haversine + word/char TF-IDF cosine similarity; synthetic incident-ID proxy evaluation + `pytest` + live backend integration. Offline proxy scores are not real-world performance claims. |
 | Geospatial DBSCAN Hotspot Analysis | **IMPLEMENTED AND TESTED** | Haversine DBSCAN with `min_samples` safeguard; `geospatial_report.json` + live `/geospatial/hotspots`. |
 | FastAPI ML Service (`:8001`) | **IMPLEMENTED AND TESTED** | `/health`, `/model/info`, `/predict`, `/duplicates/candidates`, `/geospatial/hotspots`, `/analytics/*`. |
 | Spring Boot Backend & Security (`:8080`) | **IMPLEMENTED AND TESTED** | Java 17, JWT, RBAC, full lifecycle, audit history, ML HTTP integration; `mvn test` + live E2E passed. |
